@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Focus Timer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="controls" id="controls">
+    <div class="input-group">
+      <label for="hours">Hours:</label>
+      <input type="number" id="hours" value="0" min="0" />
+    </div>
+
+    <div class="input-group">
+      <label for="minutes">Minutes:</label>
+      <input type="number" id="minutes" value="0" min="0" />
+    </div>
+
+    <div class="input-group">
+      <label for="seconds">Seconds:</label>
+      <input type="number" id="seconds" value="0" min="0" />
+    </div>
+
+    <div class="input-group">
+      <label for="fontSize">Font Size (px):</label>
+      <input type="number" id="fontSize" value="300" min="10" />
+    </div>
+
+    <div class="input-group">
+      <label for="fontFamily">Font Family:</label>
+      <select id="fontFamily">
+        <option value="Arial">Arial</option>
+        <option value="Courier New">Courier New</option>
+        <option value="Georgia">Georgia</option>
+        <option value="Verdana">Verdana</option>
+        <option value="Segoe UI" selected>Segoe UI</option>
+      </select>
+    </div>
+
+    <button id="startBtn">Start Timer</button>
+  </div>
+
+  <div id="timer" class="timer">00:00:00</div>
+
+  <div class="progress-container">
+    <div id="progressBar" class="progress-bar"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
